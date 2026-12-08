@@ -1,6 +1,6 @@
 # Patients API
 
-A lightweight REST API for managing patient records, built with **Spring Boot**. Records are kept in memory and saved to a JSON file, so it runs with no database. It was an early prototype of the patient service that later became [CareHMS API](https://github.com/25RMD/HMS_API).
+A lightweight REST API for managing patient records, built with **Spring Boot**. Records are kept in memory and saved to a JSON file, so it runs with no database. It was an early prototype of the patient service that later became [CareHMS API](https://github.com/25RMD/carehms-api).
 
 ## Tech stack
 
