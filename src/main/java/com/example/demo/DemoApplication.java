@@ -25,7 +25,7 @@ public class DemoApplication {
 		SpringApplication.run(DemoApplication.class, args);
 
 
-        file = new File("C:/Users/home/Documents/java projects/demo/src/main/resources/data.json");
+        file = new File("src/main/resources/data.json");
 
 		ObjectMapper objectMapper = new ObjectMapper();
 
